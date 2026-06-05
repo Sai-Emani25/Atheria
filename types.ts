@@ -10,9 +10,13 @@ export interface Player {
   mp: number;
   maxMp: number;
   level: number;
+  isBot?: boolean;
 }
 
 export interface GameState {
+  id: string;
+  createdAt: number;
+  updatedAt: number;
   party: Player[];
   activePlayerId: string;
   location: string;
@@ -21,6 +25,8 @@ export interface GameState {
   nextOptions: string[];
   gold: number;
   lastDiceRoll: number | null;
+  campaignStyle?: string;
+  lastImagePrompt?: string;
 }
 
 export interface NarrativeEvent {
